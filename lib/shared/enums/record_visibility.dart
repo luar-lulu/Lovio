@@ -1,0 +1,1 @@
+enum RecordVisibility { self, couple }

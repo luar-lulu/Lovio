@@ -1,0 +1,1 @@
+enum ListItemStatus { wishlist, done }

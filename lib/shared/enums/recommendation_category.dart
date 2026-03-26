@@ -1,0 +1,1 @@
+enum RecommendationCategory { restaurant, travel }

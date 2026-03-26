@@ -1,0 +1,1 @@
+enum RelationshipType { couple }

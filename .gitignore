@@ -1,0 +1,14 @@
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+.flutter-home/
+.flutter-config/
+tools/flutter/
+ios/Pods/
+macos/Pods/
+**/DerivedData/
+tools/
